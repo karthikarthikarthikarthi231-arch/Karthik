@@ -1,0 +1,87 @@
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  background: #f4f4f9;
+
+  color: #333;
+
+}
+
+header {
+
+  background: #222;
+
+  color: white;
+
+  padding: 15px;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+nav ul li a {
+
+  color: white;
+
+  text-decoration: none;
+
+}
+
+#home {
+
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+
+  color: white;
+
+  text-align: center;
+
+}
+
+section {
+
+  padding: 50px;
+
+}
+
+.project-card {
+
+  background: white;
+
+  padding: 15px;
+
+  margin: 15px 0;
+
+  border-radius: 10px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
